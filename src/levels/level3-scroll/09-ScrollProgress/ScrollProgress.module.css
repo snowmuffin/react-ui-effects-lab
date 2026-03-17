@@ -1,0 +1,68 @@
+.container {
+  position: relative;
+}
+
+.scrollArea {
+  height: calc(100vh - 80px);
+  overflow-y: auto;
+  position: relative;
+}
+
+/* Linear progress bar */
+.progressBar {
+  position: sticky;
+  top: 0;
+  height: 3px;
+  background: var(--bg-hover);
+  z-index: 10;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), #a78bfa);
+  transition: width 0.1s ease;
+  border-radius: 0 2px 2px 0;
+}
+
+/* Circular progress */
+.circleProgress {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+}
+
+.circleLabel {
+  position: absolute;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Content area */
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.content {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.content p {
+  margin-bottom: 24px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}

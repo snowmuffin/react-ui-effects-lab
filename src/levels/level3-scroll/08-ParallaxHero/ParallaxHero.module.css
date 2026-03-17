@@ -1,0 +1,136 @@
+.container {
+  height: calc(100vh - 80px);
+  overflow-y: auto;
+}
+
+.hero {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #0a0a1a 0%, #141428 50%, var(--bg-primary) 100%);
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+
+/* Background layer — floating circles / stars */
+.bgLayer {
+  z-index: 1;
+}
+
+.star {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(108, 99, 255, 0.5);
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.3);
+}
+
+.starLg {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: rgba(167, 139, 250, 0.4);
+  border-radius: 50%;
+  box-shadow: 0 0 16px rgba(167, 139, 250, 0.3);
+}
+
+/* Midground layer — mountains at bottom */
+.midLayer {
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+}
+
+.mountains {
+  width: 100%;
+  height: 40%;
+  display: block;
+}
+
+/* Foreground — hero text centered */
+.fgLayer {
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.heroTitle {
+  font-size: 64px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.heroSub {
+  font-size: 20px;
+  color: var(--text-secondary);
+  max-width: 460px;
+}
+
+.scrollHint {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-top: 24px;
+  animation: bounce 2s ease infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+/* Info block */
+.info {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.infoTitle {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.infoDesc {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Content sections below hero */
+.contentSection {
+  padding: 80px 40px;
+  min-height: 50vh;
+  max-width: 680px;
+  margin: 0 auto;
+  border-top: 1px solid var(--border);
+}
+
+.contentSection h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.contentSection p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: 16px;
+}

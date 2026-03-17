@@ -1,0 +1,105 @@
+.container {
+  max-width: 800px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.demoArea {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  min-height: 300px;
+  background: var(--bg-surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+
+.magneticWrap {
+  position: relative;
+  display: inline-block;
+  padding: 20px;
+}
+
+.magneticInner {
+  will-change: transform;
+}
+
+.magneticBtn {
+  padding: 16px 40px;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 16px;
+  transition: box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.primary:hover {
+  box-shadow: 0 0 24px var(--accent-glow);
+}
+
+.outline {
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  background: transparent;
+}
+
+.outline:hover {
+  background: var(--accent-glow);
+}
+
+.ghost {
+  color: var(--text-secondary);
+  background: transparent;
+  border: 2px solid var(--border);
+}
+
+.ghost:hover {
+  border-color: var(--text-muted);
+  color: var(--text-primary);
+}
+
+.iconBtn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  font-size: 24px;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.iconBtn:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 16px var(--accent-glow);
+}
+
+.note {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.note strong {
+  color: var(--text-secondary);
+}

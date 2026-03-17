@@ -1,0 +1,108 @@
+.container {
+  max-width: 900px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.modeToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.modeCheckbox {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 40px;
+  height: 22px;
+  background: var(--border);
+  border-radius: 11px;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  outline: none;
+  border: none;
+}
+
+.modeCheckbox::before {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
+  top: 3px;
+  left: 3px;
+  transition: transform 0.3s ease;
+}
+
+.modeCheckbox:checked {
+  background: var(--accent);
+}
+
+.modeCheckbox:checked::before {
+  transform: translateX(18px);
+}
+
+.accordion {
+  max-width: 640px;
+}
+
+.item {
+  border-bottom: 1px solid var(--border);
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: left;
+}
+
+.header:hover {
+  color: var(--accent);
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+  color: var(--text-muted);
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+.arrowOpen {
+  transform: rotate(180deg);
+}
+
+.content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.contentInner {
+  padding: 0 0 20px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 15px;
+}

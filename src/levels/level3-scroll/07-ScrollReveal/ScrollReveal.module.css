@@ -1,0 +1,99 @@
+.scrollArea {
+  height: calc(100vh - 80px);
+  overflow-y: auto;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px 200px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.intro {
+  margin-bottom: 200px;
+}
+
+/* Base state: hidden */
+.revealItem {
+  opacity: 0;
+  transition: all 0.8s cubic-bezier(0.17, 0.55, 0.55, 1);
+}
+
+/* Visible state shared by all variants */
+.visible {
+  opacity: 1;
+}
+
+/* Animation variants — initial transforms */
+.fadeUp {
+  transform: translateY(60px);
+}
+
+.fadeLeft {
+  transform: translateX(-60px);
+}
+
+.fadeRight {
+  transform: translateX(60px);
+}
+
+.scaleUp {
+  transform: scale(0.8);
+}
+
+/* Reset transforms when visible */
+.visible.fadeUp,
+.visible.fadeLeft,
+.visible.fadeRight {
+  transform: translate(0);
+}
+
+.visible.scaleUp {
+  transform: scale(1);
+}
+
+.box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 40px;
+  margin-bottom: 80px;
+}
+
+.box h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.box p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  background: var(--accent-glow);
+  color: var(--accent);
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+}
+
+.spacer {
+  height: 100px;
+}

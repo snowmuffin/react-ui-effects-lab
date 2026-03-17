@@ -1,0 +1,154 @@
+.container {
+  max-width: 900px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.toggleGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.toggleLabel {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* Base toggle (medium) */
+.toggle {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 52px;
+  height: 28px;
+  background: var(--border);
+  border-radius: 14px;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  outline: none;
+  border: none;
+  flex-shrink: 0;
+}
+
+.toggle::before {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+  top: 3px;
+  left: 3px;
+  transition: transform 0.3s ease;
+}
+
+.toggle:checked {
+  background: var(--accent);
+}
+
+.toggle:checked::before {
+  transform: translateX(24px);
+}
+
+/* Small variant */
+.toggleSmall {
+  width: 40px;
+  height: 22px;
+  border-radius: 11px;
+}
+
+.toggleSmall::before {
+  width: 16px;
+  height: 16px;
+  top: 3px;
+  left: 3px;
+}
+
+.toggleSmall:checked::before {
+  transform: translateX(18px);
+}
+
+/* Large variant */
+.toggleLarge {
+  width: 64px;
+  height: 34px;
+  border-radius: 17px;
+}
+
+.toggleLarge::before {
+  width: 28px;
+  height: 28px;
+  top: 3px;
+  left: 3px;
+}
+
+.toggleLarge:checked::before {
+  transform: translateX(30px);
+}
+
+/* Dark mode demo */
+.previewCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  transition: all 0.3s ease;
+  max-width: 360px;
+}
+
+.previewCard.light {
+  background: #ffffff;
+  border-color: #e2e2e2;
+  color: #1a1a1a;
+}
+
+.previewCardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.previewCardText {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.previewCard.light .previewCardText {
+  color: #666666;
+}
+
+.demoArea {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

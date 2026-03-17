@@ -1,0 +1,63 @@
+.container {
+  max-width: 900px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.board {
+  position: relative;
+  min-height: 500px;
+  background: var(--bg-surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: 24px;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 160px;
+  padding: 24px;
+  border-radius: var(--radius);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  cursor: grab;
+  user-select: none;
+  transition: box-shadow 0.2s ease;
+  will-change: transform;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.card:active,
+.dragging {
+  cursor: grabbing;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+  scale: 1.05;
+}
+
+.cardEmoji {
+  font-size: 36px;
+}
+
+.cardLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
